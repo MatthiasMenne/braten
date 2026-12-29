@@ -2,6 +2,8 @@
 
 A small [NiceGUI](https://nicegui.io/) web app for tracking roast and oven temperatures over time. Enter measurements, view them on a chart, and get an estimated time (ETA) for when the roast reaches your target temperature.
 
+![Roast is ready at 12:10 ... about](braten_screenshot.png)
+
 ## Setup
 
 Requires Python 3.10+.
